@@ -1,0 +1,4 @@
+ffmpeg
+tesseract-ocr
+tesseract-ocr-chi-tra
+tesseract-ocr-eng
