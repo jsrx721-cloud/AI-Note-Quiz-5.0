@@ -1,4 +1,0 @@
-.streamlit/secrets.toml
-*.db
-*.bak
-__pycache__/
