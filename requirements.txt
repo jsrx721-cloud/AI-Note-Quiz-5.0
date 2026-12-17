@@ -1,0 +1,13 @@
+streamlit>=1.40,<2
+pymupdf>=1.24
+pillow>=10
+pytesseract>=0.3.10
+jieba>=0.42.1
+icalendar>=6.0
+recurring-ical-events>=3.0
+tzdata
+ddgs>=9
+streamlit-flow-component>=1.6
+pymupdf4llm
+python-pptx>=1.0
+python-docx>=1.1
